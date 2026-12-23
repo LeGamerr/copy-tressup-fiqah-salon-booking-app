@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'notification_sender.dart';
+import 'database.dart';
 
 // Theme Colors
 const Color figmaBrown1 = Color(0xFF6D4C41);
@@ -514,6 +515,16 @@ class _CustomerHistoryPageState extends State<CustomerHistoryPage>
       final String serviceName = appointmentData?['service'] ?? 'appointment';
       final String dateStr = appointmentData?['date'] ?? '';
       final String timeStr = appointmentData?['time'] ?? '';
+
+      // SIMULATED CR-01
+      // Retrieve and demonstrate refunding the redeemed points.
+      final int pointsRedeemed = appointmentData?['pointsRedeemed'] ?? 0;
+
+      if (pointsRedeemed > 0) {
+        await DatabaseService(
+          uid: user.uid,
+        ).refundPoints(user.uid, pointsRedeemed);
+      }
 
       await FirebaseFirestore.instance
           .collection('appointments')

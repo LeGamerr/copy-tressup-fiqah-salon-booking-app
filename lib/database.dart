@@ -95,4 +95,11 @@ class DatabaseService {
       print("Error using points: $e");
     }
   }
+
+  // SIMULATED CR-01
+  // Demonstrates the proposed loyalty points refund.
+  Future<void> refundPoints(String userId, int pointsToRefund) async {
+    // Simulation only: no actual Firebase update is performed.
+    print("[SIMULATED CR-01] Refund $pointsToRefund points to user $userId");
+  }
 }
