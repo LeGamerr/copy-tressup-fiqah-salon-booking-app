@@ -654,6 +654,22 @@ class _CustomerHistoryPageState extends State<CustomerHistoryPage>
     }
   }
 
+  // SIMULATED CR-03
+  // Convert stored booking statuses into readable display labels.
+  String _statusLabel(String status) {
+    switch (status) {
+      case 'upcoming':
+      case 'confirmed':
+        return 'Upcoming';
+      case 'completed':
+        return 'Completed';
+      case 'cancelled':
+        return 'Cancelled';
+      default:
+        return status;
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final user = FirebaseAuth.instance.currentUser;
@@ -847,7 +863,7 @@ class _CustomerHistoryPageState extends State<CustomerHistoryPage>
                       borderRadius: BorderRadius.circular(20),
                     ),
                     child: Text(
-                      status.toUpperCase(),
+                      _statusLabel(status),
                       style: TextStyle(
                         fontSize: 11,
                         fontWeight: FontWeight.bold,
