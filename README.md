@@ -9,7 +9,7 @@ The system consists of three interfaces: a customer mobile application, an admin
 Customers can:
 - Book appointments based on available timeslots.
 - Select services, preferred staff and appointment times.
-- Track booking status (Pending, Approved, Completed and Cancelled).
+- Track booking status (Upcoming, Completed and Cancelled).
 - Earn and redeem loyalty points.
 - Receive appointment notifications.
 - Manage profiles and view booking history.
