@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'notification_sender.dart';
 import 'database.dart';
+// SIMULATED CR-04
+import 'discount_helper.dart';
 
 const Color figmaBrown1 = Color(0xFF6D4C41);
 const Color figmaNudeBG = Color(0xFFFDF6F0);
@@ -20,8 +22,9 @@ class StaffAppointmentsPage extends StatelessWidget {
   ) {
     final TextEditingController billController = TextEditingController();
 
-    double discountPercent = (pointsRedeemed / 100).floor() * 0.05;
-    if (discountPercent > 0.20) discountPercent = 0.20;
+    // SIMULATED CR-04
+    double discountPercent =
+        DiscountHelper.calculateDiscountPercent(pointsRedeemed);
 
     showDialog(
       context: context,
@@ -30,9 +33,14 @@ class StaffAppointmentsPage extends StatelessWidget {
         return StatefulBuilder(
           builder: (context, setDialogState) {
             double inputBill = double.tryParse(billController.text) ?? 0.0;
-            double discountAmount = inputBill * discountPercent;
-            if (discountAmount > 50.0) discountAmount = 50.0;
-            double finalAmount = inputBill - discountAmount;
+            // SIMULATED CR-04
+            double discountAmount =
+                DiscountHelper.calculateDiscountAmount(
+                    inputBill, discountPercent);
+
+            double finalAmount =
+                DiscountHelper.calculateFinalAmount(
+                    inputBill, discountAmount);
 
             return AlertDialog(
               backgroundColor: Colors.white,
