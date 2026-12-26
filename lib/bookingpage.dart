@@ -349,7 +349,8 @@ class _BookingPageState extends State<BookingPage>
                   color: figmaBrown1,
                   boxShadow: [
                     BoxShadow(
-                      color: figmaBrown1.withOpacity(0.3),
+                      // SIMULATED CR-02
+                      color: figmaBrown1.withValues(alpha: 0.3),
                       blurRadius: 8,
                       offset: const Offset(0, 3),
                     ),
@@ -414,7 +415,8 @@ class _BookingPageState extends State<BookingPage>
                             ),
                             boxShadow: [
                               BoxShadow(
-                                color: Colors.black.withOpacity(0.03),
+                                // SIMULATED CR-02
+                                color: Colors.black.withValues(alpha: 0.03),
                                 blurRadius: 10,
                                 offset: const Offset(0, 4),
                               ),
@@ -445,8 +447,9 @@ class _BookingPageState extends State<BookingPage>
                                   ),
                                   decoration: BoxDecoration(
                                     color: active
-                                        ? Colors.white.withOpacity(0.2)
-                                        : figmaBrown1.withOpacity(0.1),
+                                        // SIMULATED CR-02
+                                        ? Colors.white.withValues(alpha: 0.2)
+                                        : figmaBrown1.withValues(alpha: 0.1),
                                     borderRadius: BorderRadius.circular(12),
                                   ),
                                   child: Text(
@@ -530,7 +533,8 @@ class _BookingPageState extends State<BookingPage>
                         ),
                         boxShadow: [
                           BoxShadow(
-                            color: Colors.black.withOpacity(0.03),
+                            // SIMULATED CR-02
+                            color: Colors.black.withValues(alpha: 0.03),
                             blurRadius: 8,
                             offset: const Offset(0, 3),
                           ),
@@ -542,7 +546,8 @@ class _BookingPageState extends State<BookingPage>
                             radius: 24,
                             backgroundColor: active
                                 ? Colors.white24
-                                : figmaBrown1.withOpacity(0.1),
+                                // SIMULATED CR-02
+                                : figmaBrown1.withValues(alpha: 0.1),
                             child: Icon(
                               Icons.person,
                               color: active ? Colors.white : figmaBrown1,
@@ -682,7 +687,8 @@ class _BookingPageState extends State<BookingPage>
                         border: Border.all(
                           color: disabled
                               ? Colors.transparent
-                              : figmaBrown1.withOpacity(0.3),
+                              // SIMULATED CR-02
+                              : figmaBrown1.withValues(alpha: 0.3),
                         ),
                       ),
                       child: Text(
@@ -725,7 +731,8 @@ class _BookingPageState extends State<BookingPage>
                       borderRadius: BorderRadius.circular(20),
                       boxShadow: [
                         BoxShadow(
-                          color: Colors.black.withOpacity(0.08),
+                          // SIMULATED CR-02
+                          color: Colors.black.withValues(alpha: 0.08),
                           blurRadius: 20,
                           offset: const Offset(0, 10),
                         ),
@@ -786,7 +793,8 @@ class _BookingPageState extends State<BookingPage>
                             color: figmaNudeBG,
                             borderRadius: BorderRadius.circular(12),
                             border: Border.all(
-                              color: figmaBrown1.withOpacity(0.2),
+                              // SIMULATED CR-02
+                              color: figmaBrown1.withValues(alpha: 0.2),
                             ),
                           ),
                           child: DropdownButton<int>(
@@ -850,7 +858,8 @@ class _BookingPageState extends State<BookingPage>
                         borderRadius: BorderRadius.circular(16),
                       ),
                       elevation: 5,
-                      shadowColor: figmaBrown1.withOpacity(0.4),
+                      // SIMULATED CR-02
+                      shadowColor: figmaBrown1.withValues(alpha: 0.4),
                     ),
                     onPressed: _submitBooking,
                     child: const Text(
