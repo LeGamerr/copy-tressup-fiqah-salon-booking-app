@@ -1,0 +1,92 @@
+==========================================
+CR-04 CALCULATION VERIFICATION
+Version: v1.0.0-CR04
+Merge commit: f33ffd3
+==========================================
+
+TC04-01: PASS
+Points: 0 | Bill: RM100.00
+Expected percentage: 0%
+Actual percentage: 0%
+Expected discount: RM0.00
+Actual discount: RM0.00
+Original total: RM100.00
+Expected total: RM100.00
+Actual total: RM100.00
+
+TC04-02: PASS
+Points: 99 | Bill: RM100.00
+Expected percentage: 0%
+Actual percentage: 0%
+Expected discount: RM0.00
+Actual discount: RM0.00
+Original total: RM100.00
+Expected total: RM100.00
+Actual total: RM100.00
+
+TC04-03: PASS
+Points: 100 | Bill: RM100.00
+Expected percentage: 5%
+Actual percentage: 5%
+Expected discount: RM5.00
+Actual discount: RM5.00
+Original total: RM95.00
+Expected total: RM95.00
+Actual total: RM95.00
+
+TC04-04: PASS
+Points: 200 | Bill: RM100.00
+Expected percentage: 10%
+Actual percentage: 10%
+Expected discount: RM10.00
+Actual discount: RM10.00
+Original total: RM90.00
+Expected total: RM90.00
+Actual total: RM90.00
+
+TC04-05: PASS
+Points: 400 | Bill: RM100.00
+Expected percentage: 20%
+Actual percentage: 20%
+Expected discount: RM20.00
+Actual discount: RM20.00
+Original total: RM80.00
+Expected total: RM80.00
+Actual total: RM80.00
+
+TC04-06: PASS
+Points: 500 | Bill: RM100.00
+Expected percentage: 20%
+Actual percentage: 20%
+Expected discount: RM20.00
+Actual discount: RM20.00
+Original total: RM80.00
+Expected total: RM80.00
+Actual total: RM80.00
+
+TC04-07: PASS
+Points: 400 | Bill: RM400.00
+Expected percentage: 20%
+Actual percentage: 20%
+Expected discount: RM50.00
+Actual discount: RM50.00
+Original total: RM350.00
+Expected total: RM350.00
+Actual total: RM350.00
+
+TC04-08: PASS
+Points: 500 | Bill: RM300.00
+Expected percentage: 20%
+Actual percentage: 20%
+Expected discount: RM50.00
+Actual discount: RM50.00
+Original total: RM250.00
+Expected total: RM250.00
+Actual total: RM250.00
+
+==========================================
+Total tests: 8
+Passed: 8
+Failed: 0
+Overall result: PASS
+==========================================
