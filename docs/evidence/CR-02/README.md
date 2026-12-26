@@ -17,6 +17,8 @@ CR-02: Replace deprecated `withOpacity()` in the booking page (Adaptive Maintena
 | `analyze_after.txt` | `flutter analyze` after the change: 197 issues, none new |
 | `cr02_color_check_test.dart` | Test that compares each old colour with its new one |
 | `color_check.txt` | Result of that test: all 10 match |
+| `CR-02_Merged_pull_request.png` | Screenshot of the merged pull request, with its review and issue |
+| `CR-02_Colour_check.png` | Screenshot of `color_check.txt` on GitHub |
 
 ## Limits
 
