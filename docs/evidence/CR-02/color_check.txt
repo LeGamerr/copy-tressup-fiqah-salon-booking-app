@@ -1,0 +1,11 @@
+L352 before 4d6d4c41 after 4d6d4c41 alpha diff 0.00196
+L417 before 8000000 after 8000000 alpha diff 0.00137
+L448 before 33ffffff after 33ffffff alpha diff 0.00000
+L449 before 1a6d4c41 after 1a6d4c41 alpha diff 0.00196
+L533 before 8000000 after 8000000 alpha diff 0.00137
+L545 before 1a6d4c41 after 1a6d4c41 alpha diff 0.00196
+L685 before 4d6d4c41 after 4d6d4c41 alpha diff 0.00196
+L728 before 14000000 after 14000000 alpha diff 0.00157
+L789 before 336d4c41 after 336d4c41 alpha diff 0.00000
+L853 before 666d4c41 after 666d4c41 alpha diff 0.00000
+00:00 +10: All tests passed!
